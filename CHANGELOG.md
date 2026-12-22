@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.6.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.6.4] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -233,7 +237,8 @@ First public release.
 
 - Register Build and Release workflows on main
 
-[Unreleased]: https://github.com/prohand/gladys-mammotion/compare/v1.6.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-mammotion/compare/v1.6.5...HEAD
+[1.6.5]: https://github.com/prohand/gladys-mammotion/compare/v1.6.4...v1.6.5
 [1.6.4]: https://github.com/prohand/gladys-mammotion/compare/v1.6.3...v1.6.4
 [1.6.3]: https://github.com/prohand/gladys-mammotion/compare/v1.6.2...v1.6.3
 [1.6.2]: https://github.com/prohand/gladys-mammotion/compare/v1.6.1...v1.6.2
